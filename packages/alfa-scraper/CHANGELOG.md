@@ -1,5 +1,11 @@
 # @siteimprove/alfa-scraper
 
+## 0.84.5
+
+### Patch Changes
+
+- **Changed:** Update Alfa ([#501](https://github.com/Siteimprove/alfa-integrations/pull/501))
+
 ## 0.84.4
 
 ## 0.84.3
